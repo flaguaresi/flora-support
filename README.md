@@ -1,9 +1,9 @@
-# Flora — Support & Privacy Policy
+# Serena — Support & Privacy Policy
 
-Public static pages for the Flora app (menstrual cycle tracker), required for
+Public static pages for the Serena app (menstrual cycle tracker), required for
 App Store submission:
 
-- Support: https://flora.hirolabs.com.br/
-- Privacy Policy: https://flora.hirolabs.com.br/privacidade.html
+- Support: https://serena.hirolabs.com.br/
+- Privacy Policy: https://serena.hirolabs.com.br/privacidade.html
 
 The app's source code lives in a separate, private repository.
